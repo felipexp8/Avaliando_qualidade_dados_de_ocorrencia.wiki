@@ -18,7 +18,8 @@ Methods:
 Attributes: ```vaziop, deafaultFile```
 
 Methods:
-__init__(self)
+
+```__init__(self)```
 ```pandasAdapter(pandasDataFrame)```
 ``` verificaTaxonomiaAsNumpy(dadosd)```
   
