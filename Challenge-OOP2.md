@@ -25,9 +25,7 @@ Attributes: ```dados, df, dict_header, header, auxh```
 
 Methods:
 
-```pandasAdapter(pandasDataFrame)()
-
-verificaTaxonomiaAsNumpy(dadosd)()
+```pandasAdapter(pandasDataFrame)(), verificaTaxonomiaAsNumpy(dadosd)()
 ```
 
 1.4 mapear
