@@ -52,7 +52,7 @@ Methods:
 
 ```__init__(caminho,sep,chave)```
 
-```Validar_localidade(coordenadas, UF)```
+Validar_localidade(coordenadas, UF)```
 
 ## Download:
 
@@ -69,7 +69,9 @@ Methods:
 
 ## Exemplo
 
-
+```from FAWA.final import * 
+dados FindNan(filepath)
+```
 
 ## Authors:
 
