@@ -18,6 +18,9 @@ Methods:
 Attributes: ```vaziop, deafaultFile```
 
 Methods:
+__init__(self)
+```pandasAdapter(pandasDataFrame)```
+``` verificaTaxonomiaAsNumpy(dadosd)```
   
 1.3 wana
 
@@ -25,14 +28,16 @@ Attributes: ```dados, df, dict_header, header, auxh```
 
 Methods:
 
-```pandasAdapter(pandasDataFrame)()```
-``` verificaTaxonomiaAsNumpy(dadosd)()```
+
 
 1.4 mapear
 
 Attributes: ```dados, chave```
 
 Methods:
+
+```__init__(caminho,sep,chave)```
+```Validar_localidade(coordenadas, UF)()```
 
 
 
