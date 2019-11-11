@@ -9,7 +9,7 @@ These instructions will give you an overview of the project and instructions to 
 ## Files:
 __Code :__ final.py
 
-__Dataset__: CSV local file path or url address
+__Dataset :__ CSV local file path or url address
 ## 1.Classes
 ### 1.1 FindNan
 
