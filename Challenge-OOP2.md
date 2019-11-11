@@ -71,9 +71,9 @@ Methods:
 
 ```from FAWA.final import *```
 
-```dados = FindNan(filepath)```
+dados = FindNan(filepath)```
 
-```print(FindNan(dados))```
+print(FindNan(dados))```
 
 ## Authors:
 
