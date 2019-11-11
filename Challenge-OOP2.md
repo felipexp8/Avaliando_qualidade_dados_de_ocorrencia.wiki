@@ -6,7 +6,7 @@
 
 These instructions will give you an overview of the project and instructions to run on your local machine for development and testing purposes.
 
-## Files:
+## Files
 __Code:__ final.py
 
 __Dataset:__ CSV local file path or url address
