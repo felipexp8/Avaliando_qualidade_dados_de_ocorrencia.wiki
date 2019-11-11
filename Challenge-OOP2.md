@@ -69,9 +69,9 @@ Methods:
 
 ## Exemplo
 
-```from FAWA.final import *```
+```from FAWA.final import *
 
-dados = FindNan(filepath)```
+dados = FindNan(filepath)
 
 print(FindNan(dados))```
 
