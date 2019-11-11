@@ -4,10 +4,10 @@
 
 ## Getting Started:
 
-These instructions will give you an overview of the project and instructions to running on your local machine for development and testing purposes.
+These instructions will give you an overview of the project and instructions to run on your local machine for development and testing purposes.
 
 ## Files:
-__Code__: final.py
+__Code :__ final.py
 
 __Dataset__: CSV local file path or url address
 ## 1.Classes
