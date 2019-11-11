@@ -17,7 +17,10 @@ __Dataset:__ CSV local file path or url address
 
 ## Installing
  * Create a conda environment 
+
 ``` conda create -n environment name ```
+
+* Install package
 
 ``` pip/pip3 install . --user```
 
