@@ -24,14 +24,14 @@ __Dataset:__ CSV local file path or url address
 
 ``` pip/pip3 install . --user```
 
-## 1. Classes
-### 1.1 FindNan
+## Classes
+### 1. FindNan
 
 Attributes: ```df ```
 
 Methods:
 
-### 1.2 AvaliaTax
+### 2. AvaliaTax
 
 Attributes: ```vaziop, deafaultFile```
 
@@ -43,7 +43,7 @@ Methods:
 
 ``` verificaTaxonomiaAsNumpy(dadosd)```
   
-### 1.3 wana
+### 3. wana
 
 Attributes: ```dados, df, dict_header, header, auxh```
 
@@ -57,7 +57,7 @@ Methods:
 
 ```show_and_save()```
 
-### 1.4 mapear
+### 4. mapear
 
 Attributes: ```dados, chave```
 
