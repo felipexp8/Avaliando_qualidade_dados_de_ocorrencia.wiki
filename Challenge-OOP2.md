@@ -1,8 +1,7 @@
 ## Team:
-* Felipe
-* Wana
-* Andre
-* Alexandre
+
+* FAWA
+
 ## Getting Started:
 
 These instructions will give you an overview of the project and instructions to running on your local machine for development and testing purposes.
@@ -54,5 +53,10 @@ Methods:
 
 ```Validar_localidade(coordenadas, UF)```
 
+## Authors:
 
+* Felipe
+* Wana
+* Andre
+* Alexandre
 
