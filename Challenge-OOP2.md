@@ -65,7 +65,7 @@ Methods:
 
 * Install package
 
-``` pip/pip3 install . --user```
+``` pip(or pip3) install . --user```
 
 ## Exemplo
 
