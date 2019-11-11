@@ -1,8 +1,8 @@
-## Team:
+## Team
 
 * FAWA
 
-## Getting Started:
+## Getting Started
 
 These instructions will give you an overview of the project and instructions to run on your local machine for development and testing purposes.
 
@@ -10,7 +10,12 @@ These instructions will give you an overview of the project and instructions to 
 __Code :__ final.py
 
 __Dataset :__ CSV local file path or url address
-## 1.Classes
+
+## Installing
+
+![Download](https://github.com/felipexp8/Avaliando_qualidade_dados_de_ocorrencia/tree/master/Entregas/Grupo_Felipe_Wana_Andre_Alexandre/package)
+
+## 1. Classes
 ### 1.1 FindNan
 
 Attributes: ```df ```
