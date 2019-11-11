@@ -70,6 +70,7 @@ Methods:
 ## Exemplo
 
 ```from FAWA.final import * 
+
 dados FindNan(filepath)
 ```
 
