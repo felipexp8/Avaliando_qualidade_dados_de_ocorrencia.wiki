@@ -29,7 +29,10 @@ Attributes: ```dados, df, dict_header, header, auxh```
 
 Methods:
 
-
+```__init__(self,file,sep)```
+```dict()```
+```entry()```
+```show_and_save()```
 
 1.4 mapear
 
