@@ -13,7 +13,7 @@ __Dataset:__ CSV local file path or url address
 
 ## Installing
 
-__Download:__ ![package](https://github.com/felipexp8/Avaliando_qualidade_dados_de_ocorrencia/tree/master/Entregas/Grupo_Felipe_Wana_Andre_Alexandre/package))
+__Download:__ ![package](https://github.com/felipexp8/Avaliando_qualidade_dados_de_ocorrencia/tree/master/Entregas/Grupo_Felipe_Wana_Andre_Alexandre/package)
 
 ## 1. Classes
 ### 1.1 FindNan
