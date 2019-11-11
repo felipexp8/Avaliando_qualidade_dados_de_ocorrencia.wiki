@@ -9,20 +9,7 @@ These instructions will give you an overview of the project and instructions to 
 ## Files
 __Code:__ final.py
 
-__Dataset:__ CSV local file path or url address
-
-## Download:
-
-[package](https://github.com/felipexp8/Avaliando_qualidade_dados_de_ocorrencia/tree/master/Entregas/Grupo_Felipe_Wana_Andre_Alexandre/package)
-
-## Installing
- * Create a conda environment 
-
-``` conda create -n environment name ```
-
-* Install package
-
-``` pip/pip3 install . --user```
+__Dataset:__ CSV local file path or url addres
 
 ## Classes
 ### 1. FindNan
@@ -66,6 +53,23 @@ Methods:
 ```__init__(caminho,sep,chave)```
 
 ```Validar_localidade(coordenadas, UF)```
+
+## Download:
+
+[package](https://github.com/felipexp8/Avaliando_qualidade_dados_de_ocorrencia/tree/master/Entregas/Grupo_Felipe_Wana_Andre_Alexandre/package)
+
+## Installing
+ * Create a conda environment 
+
+``` conda create -n environment name ```
+
+* Install package
+
+``` pip/pip3 install . --user```
+
+## Exemplo
+
+
 
 ## Authors:
 
