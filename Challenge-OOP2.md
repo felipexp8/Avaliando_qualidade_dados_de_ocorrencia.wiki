@@ -89,20 +89,17 @@ panas_to_numpy = AvaliaTax.pandasAdapter(dados.df)
 #print result of AvaliaTax
 print(AvaliaTax.verificaTaxonomiaAsNumpy(pandas_to_numpy))
 
-#Class wana
+#Class wana (filtering)
 filter_w  = wana()
-dados.df = file0
+filter_w.file0  = dados.df
 #creating a dictionary
-filter.dict()
-#get entry from user
-filter.entry()
-#get result and save
-filter.show_and_save()
-
+filter_w.dict()
+#get entry from user and save result
+filter_w.show_and_save()
+   
 #Class mapear
-mapear = mapear()
-
-mapear.validar_localidade(dados.df.Longitude.loc[2], dados.df.Latitude.loc[2],"RR") 
+map = mapear()
+map.validar_localidade(dados.df.Longitude.loc[2], dados.df.Latitude.loc[2],"RR") 
 
 ```
 
