@@ -69,15 +69,34 @@ Methods:
 
 ## Exemplo
 
-```from FAWA.final import *```
+```
+from FAWA.final import *
 
-```dados = FindNan(filepath)```
+dados = FindNan(filepath)
 
-```print(FindNan(dados))```
+#pint result of class FinNan
+print(FindNan(dados))
 
-```panas_to_numpy = AvaliaTax.pandasAdapter(dados.df) ```
+#adapting data
+panas_to_numpy = AvaliaTax.pandasAdapter(dados.df)
 
-```print(AvaliaTax.verificaTaxonomiaAsNumpy(pandas_to_numpy))```
+#print result of AvaliaTax
+print(AvaliaTax.verificaTaxonomiaAsNumpy(pandas_to_numpy))
+
+filter_w  = wana()
+
+#creating a dictionary
+filter.dict()
+
+#get entry from user
+filter.entry()
+
+#get result and save
+filter.show_and_save()
+
+mapear = mapear()
+
+mapear.validar_localidade(dados.df.Longitude.loc[2], dados.df.Latitude.loc[2],"RR") 
 
 ```
 
