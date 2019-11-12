@@ -75,6 +75,12 @@ Methods:
 
 ```print(FindNan(dados))```
 
+```panas_to_numpy = AvaliaTax.pandasAdapter(dados.df) ```
+
+```print(AvaliaTax.verificaTaxonomiaAsNumpy(pandas_to_numpy))```
+
+```
+
 ## Authors:
 
 * Felipe
